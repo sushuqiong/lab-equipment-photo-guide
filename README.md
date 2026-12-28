@@ -1,6 +1,6 @@
 <div align="center">
 
-**Skill Atelier · 公开科普资料**
+**公开科普资料 / Public science-writing material**
 
 [作者主页](https://github.com/sushuqiong) · [全部项目](https://sushuqiong.github.io/)
 
